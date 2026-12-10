@@ -1,0 +1,5 @@
+# Données réelles des planteurs : NE JAMAIS PUBLIER
+livraisons.csv
+test_temp.csv
+__pycache__/
+.vscode/
